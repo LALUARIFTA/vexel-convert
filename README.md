@@ -1,5 +1,7 @@
 # VexelFlow
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template dashboard frontend untuk workspace konversi file. Dibuat sebagai static website yang bisa dibuka langsung di browser dan dipublikasikan melalui GitHub Pages.
 
 ![VexelFlow dashboard preview](assets/img/preview.png)
